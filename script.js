@@ -19,7 +19,7 @@ const herLocation = "HER LOCATION";
 const myLocation = "Accra, Ghana";
 
 // Welcome screen
-const welcomeGreeting = `Hey, ${herName === "Justina" ? "You" : herName}`;
+const welcomeGreeting = `Hey, ${herName === "Edna" ? "You" : herName}`;
 
 // "For You" section — first line types out, second line appears after "Read More"
 const mainMessage =
@@ -38,9 +38,9 @@ const specialQualities = [
 
 // Gallery captions — put your real photos at assets/photos/photo1.jpg … photo4.jpg
 const photos = [
-  { src: "assets/photos/photo1.jpeg", caption: "Ataa maame 📸" },
-  { src: "assets/photos/photo2.jpeg", caption: "One of my favorites" },
-  { src: "assets/photos/photo3.jpeg", caption: "You, being you" },
+  { src: "assets/photos/photo1.jpeg", caption: "Simply Irresistible ❤️ 📸" },
+  { src: "assets/photos/photo2.jpeg", caption: "You being you ❤️" },
+  { src: "assets/photos/photo3.jpeg", caption: "Forever My Favorite ❤️" },
   { src: "assets/photos/photo4.jpeg", caption: "I still smile at this one" },
 ];
 
@@ -420,7 +420,7 @@ function initMusicPlayer() {
 
 function initDistance() {
   $("#my-location").textContent = myLocation;
-  $("#her-location").textContent = herLocation === "HER LOCATION" ? "Somewhere special" : herLocation;
+  $("#her-location").textContent = herLocation === "HER LOCATION" ? "Kumasi" : herLocation;
 }
 
 
